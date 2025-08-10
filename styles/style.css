@@ -1,0 +1,222 @@
+
+.azeret-mono-normal {
+  font-family: "Azeret Mono", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* shayar style */
+.text-center{
+  text-align: center;
+}
+/* nav bar */
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 150px;
+}
+
+.nav-bar{
+font-size: 28px;
+font-weight: 800;
+
+}
+
+.nav-btn{
+ font-size: 20px;
+ font-weight: 400;
+ padding: 17px 24px;
+ border-radius: 8px;
+ opacity: 80%;
+}
+
+/* banner style */
+
+.banner{
+  background-image: url('../assets/Hero-bg.png');
+}
+
+.banner-title{
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 68px;
+}
+
+.banner-description{
+  font-size: 16px;
+  line-height: 26px;
+  color: rgba(13, 19, 33, 1);
+  opacity: 70%;
+}
+
+.banner-btn{
+ font-size: 20px;
+ font-weight: 600;
+ background-color: black;
+ color: white;
+ border-radius: 8px;
+ gap: 10px;
+ padding: 24px 21px;
+}
+
+/* hero style */
+.hero{
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.hero-title{
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.hero-description{
+  font-size: 16px;
+  line-height: 26px;
+  opacity: 70%;
+  color: rgba(13, 19, 33, 1);
+}
+
+.sec1{
+  display: flex;
+  padding: 48px;
+}
+
+.sec-title{
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 36px;
+  color:rgba(13, 19, 33, 0.7);
+}
+
+.sec-description{
+  font-size: 16px;
+  line-height: 26px;
+  color: rgba(13, 19, 33, 1);
+  opacity: 70%;
+}
+
+.sec-btn{
+  font-size: 20px;
+  font-weight: 600;
+  padding: 12px 20px;
+  color: rgba(13, 19, 33, 1);
+  opacity: 70%;
+  cursor: pointer;
+}
+
+.sec2{
+  display: flex;
+  padding: 48px;
+}
+
+.sec3{
+  display: flex;
+  padding: 48px;
+}
+
+/* inspiration style */
+.my-inspiration{
+  max-width: 1140px;
+ margin: 0 auto;
+}
+
+.inspiration-title{
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.inspiration-description{
+  font-size: 16px;
+  line-height: 26px;
+  color: #0D1321;
+  opacity: 70%;
+  gap: 24;
+
+}
+
+.inspiration-vedio{
+    text-align: center;
+  margin-top: 48px;
+}
+
+.current-target{
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.target-container{
+  margin: 151px 150px 50px 150px;
+}
+
+.target-title{
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.card-items{
+  display: flex;
+  gap: 32px;
+}
+
+.item1{
+  background-color: rgb(230, 230, 221);
+}
+
+.item2{
+background-color: rgb(231, 233, 233);
+}
+
+.item3{
+  background-color: antiquewhite;
+}
+
+.Next-target{
+  margin-top: 100px;
+}
+
+
+.Next-target-container{
+  display: flex;
+  margin-top: 24px;
+ 
+}
+/* supporet */
+.support{
+  max-width: 1140px;
+  margin: 0 auto;
+ 
+}
+
+.support-container{
+  margin-top: 24px;
+   background-image: url(../assets/handshake.jpg);
+  height: 200px;
+ background-position: center;
+ background-size:cover;
+ text-align: center;
+ justify-content: center;
+ padding-top: 20px;
+}
+
+.support-container-title{
+  color: white;
+}
+
+.support-container-description{
+  color:white;
+}
+/* footer */
+.footer{
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+
+.foot-container{
+  display: flex;
+  margin-top: 80px;
+  justify-content: space-between;
+  padding: 32px 150px 0px 150px;
+}
+
